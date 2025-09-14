@@ -1,0 +1,13 @@
+{
+  "name": "tweet-generator",
+  "version": "1.0.0",
+  "description": "A simple tweet generator website hosted on Vercel.",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "@vercel/node": "^2.0.0"
+  },
+  "private": true
+}
